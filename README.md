@@ -32,7 +32,7 @@ Real-Time-Stock-Market-Dashboard/
 
 1. Clone the repo and open the folder:
    ```bash
-   git clone [https://github.com/suhanapadhi8081/Real-Time-Stock-Market-Dashboard.git](https://github.com/suhanapadhi8081/Real-Time-Stock-Market-Dashboard.git)
+   git clone https://github.com/suhanapadhi8081/Real-Time-Stock-Market-Dashboard
    cd Real-Time-Stock-Market-Dashboard
    ```
 
